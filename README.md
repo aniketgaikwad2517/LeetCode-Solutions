@@ -52,6 +52,16 @@ I use this repository to:
 
 <details>
 <summary><b>📖 Explore solutions by topic</b></summary>
+## 📂 Solved Problems
+
+| # | Problem | Topic | Difficulty | Solution |
+|---|---|---|---|---|
+| 1 | Two Sum | Array, Hash Table | Easy | [View Code](./0001-two-sum/) |
+| 2 | Add Two Numbers | Linked List, Math, Recursion | Medium | [View Code](./0002-add-two-numbers/) |
+
+---
+
+**More solutions will be added as I continue solving LeetCode problems!**
 
 <!---LeetCode Topics Start-->
 <!---LeetCode Topics End-->
