@@ -110,6 +110,7 @@ I use this repository to:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Trie
 |  |
 | ------- |
@@ -118,4 +119,12 @@ I use this repository to:
 |  |
 | ------- |
 | [0015-3sum](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0015-3sum) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
