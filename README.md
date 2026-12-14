@@ -62,22 +62,6 @@ I use this repository to:
 
 **More solutions will be added as I continue solving LeetCode problems!**
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-## Binary Search
-|  |
-| ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-## Divide and Conquer
-|  |
-| ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
-<!---LeetCode Topics End-->
-
 </details>
 
 ## 🎯 My Goals
