@@ -63,6 +63,7 @@ I use this repository to:
 | 11 | Container With Most Water | Array, Two Pointers, Greedy | Medium | Python | [View Code](./0011-container-with-most-water/) |
 | 14 | Longest Common Prefix | Array, String, Trie | Easy | Python | [View Code](./0014-longest-common-prefix/) |
 | 15 | 3Sum | Array, Two Pointers, Sorting | Medium | Python | [View Code](./0015-3sum/) |
+| 412 | Fizz Buzz | String, Math, Simulation | Easy | Python | [View Code](./0412-fizz-buzz/) |
 <!-- SOLVED-PROBLEMS:END -->
 
 ---
