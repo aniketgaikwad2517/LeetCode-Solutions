@@ -123,6 +123,7 @@ I use this repository to:
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
