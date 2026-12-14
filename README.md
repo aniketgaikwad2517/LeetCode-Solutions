@@ -52,7 +52,6 @@ I use this repository to:
 
 <details>
 <summary><b>📖 Explore solutions by topic</b></summary>
-## 📂 Solved Problems
 
 | # | Problem | Topic | Difficulty | Solution |
 |---|---|---|---|---|
