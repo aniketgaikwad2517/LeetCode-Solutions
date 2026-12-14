@@ -124,6 +124,7 @@ I use this repository to:
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
