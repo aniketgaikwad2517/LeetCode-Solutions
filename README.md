@@ -61,6 +61,7 @@ I use this repository to:
 | 2 | Add Two Numbers | Linked List, Math, Recursion | Medium | Python | [View Code](./0002-add-two-numbers/) |
 | 4 | Median of Two Sorted Arrays | Array, Binary Search, Divide and Conquer | Hard | Python | [View Code](./0004-median-of-two-sorted-arrays/) |
 | 11 | Container With Most Water | Array, Two Pointers, Greedy | Medium | Python | [View Code](./0011-container-with-most-water/) |
+| 14 | Longest Common Prefix | Array, String, Trie | Easy | Python | [View Code](./0014-longest-common-prefix/) |
 <!-- SOLVED-PROBLEMS:END -->
 
 ---
