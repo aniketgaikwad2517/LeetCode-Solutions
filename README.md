@@ -100,6 +100,7 @@ I use this repository to:
 | [0011-container-with-most-water](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 ## Two Pointers
 |  |
 | ------- |
@@ -127,9 +128,30 @@ I use this repository to:
 | ------- |
 | [0007-reverse-integer](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
