@@ -131,6 +131,7 @@ I use this repository to:
 | [0007-reverse-integer](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
@@ -161,4 +162,12 @@ I use this repository to:
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0050-powx-n) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
