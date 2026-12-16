@@ -117,6 +117,7 @@ I use this repository to:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0171-excel-sheet-column-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Trie
 |  |
@@ -133,6 +134,7 @@ I use this repository to:
 | [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0171-excel-sheet-column-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
