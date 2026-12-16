@@ -67,6 +67,7 @@ I use this repository to:
 | 15 | 3Sum | Array, Two Pointers, Sorting | Medium | Python | [View Code](./0015-3sum/) |
 | 50 | Pow(x, n) | Math, Recursion | Medium | Python | [View Code](./0050-powx-n/) |
 | 69 | Sqrt(x) | Math, Binary Search, Newton's Method | Easy | Python | [View Code](./0069-sqrtx/) |
+| 171 | Excel Sheet Column Number | String, Math | Easy | Python | [View Code](./0171-excel-sheet-column-number/) |
 | 204 | Count Primes | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | Medium | Python | [View Code](./0204-count-primes/) |
 | 412 | Fizz Buzz | String, Math, Simulation | Easy | Python | [View Code](./0412-fizz-buzz/) |
 <!-- SOLVED-PROBLEMS:END -->
