@@ -66,6 +66,7 @@ I use this repository to:
 | 14 | Longest Common Prefix | Array, String, Trie | Easy | Python | [View Code](./0014-longest-common-prefix/) |
 | 15 | 3Sum | Array, Two Pointers, Sorting | Medium | Python | [View Code](./0015-3sum/) |
 | 50 | Pow(x, n) | Math, Recursion | Medium | Python | [View Code](./0050-powx-n/) |
+| 67 | Add Binary | String, Math, Simulation, Bit Manipulation | Medium | Python | [View Code](./0067-add-binary/) |
 | 69 | Sqrt(x) | Math, Binary Search, Newton's Method | Easy | Python | [View Code](./0069-sqrtx/) |
 | 171 | Excel Sheet Column Number | String, Math | Easy | Python | [View Code](./0171-excel-sheet-column-number/) |
 | 204 | Count Primes | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | Medium | Python | [View Code](./0204-count-primes/) |
