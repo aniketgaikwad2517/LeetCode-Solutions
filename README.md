@@ -118,6 +118,7 @@ I use this repository to:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0067-add-binary](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0171-excel-sheet-column-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Trie
@@ -134,6 +135,7 @@ I use this repository to:
 | [0007-reverse-integer](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
@@ -141,6 +143,7 @@ I use this repository to:
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Enumeration
 |  |
@@ -174,4 +177,8 @@ I use this repository to:
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
