@@ -68,6 +68,7 @@ I use this repository to:
 | 50 | Pow(x, n) | Math, Recursion | Medium | Python | [View Code](./0050-powx-n/) |
 | 67 | Add Binary | String, Math, Simulation, Bit Manipulation | Medium | Python | [View Code](./0067-add-binary/) |
 | 69 | Sqrt(x) | Math, Binary Search, Newton's Method | Easy | Python | [View Code](./0069-sqrtx/) |
+| 121 | Best Time to Buy and Sell Stock | Array, Dynamic Programming | Easy | Python | [View Code](./0121-best-time-to-buy-and-sell-stock/) |
 | 171 | Excel Sheet Column Number | String, Math | Easy | Python | [View Code](./0171-excel-sheet-column-number/) |
 | 172 | Factorial Trailing Zeroes | Math | Medium | Python | [View Code](./0172-factorial-trailing-zeroes/) |
 | 204 | Count Primes | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | Medium | Python | [View Code](./0204-count-primes/) |
