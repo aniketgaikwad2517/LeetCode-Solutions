@@ -71,6 +71,7 @@ I use this repository to:
 | 121 | Best Time to Buy and Sell Stock | Array, Dynamic Programming | Easy | Python | [View Code](./0121-best-time-to-buy-and-sell-stock/) |
 | 171 | Excel Sheet Column Number | String, Math | Easy | Python | [View Code](./0171-excel-sheet-column-number/) |
 | 172 | Factorial Trailing Zeroes | Math | Medium | Python | [View Code](./0172-factorial-trailing-zeroes/) |
+| 189 | Rotate Array | Array, Two Pointers, Math | Medium | Python | [View Code](./0189-rotate-array/) |
 | 204 | Count Primes | Array, Math, Enumeration, Number Theory, Primality Test, Sieve Theory, Prime Number Sieve | Medium | Python | [View Code](./0204-count-primes/) |
 | 412 | Fizz Buzz | String, Math, Simulation | Easy | Python | [View Code](./0412-fizz-buzz/) |
 <!-- SOLVED-PROBLEMS:END -->
