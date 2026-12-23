@@ -108,12 +108,14 @@ I use this repository to:
 | [0014-longest-common-prefix](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0189-rotate-array](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Greedy
 |  |
 | ------- |
@@ -143,6 +145,7 @@ I use this repository to:
 | [0069-sqrtx](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/aniketgaikwad2517/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
